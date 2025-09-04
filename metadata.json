@@ -1,0 +1,5 @@
+{
+  "name": "BazaarAssist",
+  "description": "An AI-powered Customer Support & Sales chatbot MVP. Businesses can upload FAQs, and the AI will use that knowledge to answer customer questions in English and Urdu.",
+  "requestFramePermissions": []
+}
